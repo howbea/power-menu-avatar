@@ -1,0 +1,8 @@
+{
+  "name": "Power Menu Avatar",
+  "description": "Add avatar to power menu",
+  "uuid": "powermenuavatar@github.howbea",
+  "shell-version": [
+    "46", "47", "48", "49"
+  ]
+}
